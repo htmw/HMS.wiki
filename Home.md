@@ -49,7 +49,7 @@
 ***
 <h2>CS691 - Fall 2022 Deliverables</h2>
 
-***
+
 
 <p>Sprint 1 Presentation</p>
 <li>
@@ -58,7 +58,7 @@
 <br>1.2<a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20HMS.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 </li>
 
-***
+
 
 <p>Sprint 2 Presentation</p>
 <li>
@@ -67,7 +67,7 @@
 <br>2.2<a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Sprint%202.0.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 </li>
 
-***
+
 
 <p>Sprint 3 Presentation</p>
 <li>
@@ -76,7 +76,7 @@
 <br>3.2  <a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%203.11.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 </li>
 
-***
+
 
 <p>Sprint 4 Presentation</p>
 <li>
@@ -86,7 +86,6 @@
 </li>
 
 
-***
 
 <p>Sprint 5 Presentation</p>
 <li>
@@ -94,6 +93,7 @@
 <br>5.1  <a href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%205.pdf">View Deliverable 5 Presentation Slides as PDF</a>
 <br>5.2  <a id="user-content-raw-url" href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%205.pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
 </li>
+
 ***
 
 <p>Jira</p>
