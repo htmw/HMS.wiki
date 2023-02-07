@@ -5,7 +5,7 @@
 ***
 
 <h1 align="left">Project Description</h1>
-<p>The project Hospital Management System includes patient registration, data storage in the system, and computerized billing in the pharmacy and labs. The web application has the capability of assigning a unique id to each patient and automatically storing the details of each patient and staff member.It has a search function to determine the current status of each room. Using the id, the user can look up a doctor's availability and patient information.</p>
+<p>The project Hospital Management System includes patient registration, data storage in the system, and computerized billing in the pharmacy and labs. The web application has the capability of assigning a unique id to each patient and automatically storing the details of each patient and staff member. It has a search function to determine the current status of each room. Using the id, the user can look up a doctor's availability and patient information.</p>
 
 ***
 <h1 align="left">Team Members</h1>
@@ -50,7 +50,7 @@
 <h2>CS691 - Fall 2022 Deliverables</h2>
 
 
-
+<br>
 <p>Sprint 1 Presentation</p>
 <li>
 <a href="https://youtu.be/f2jrdA6GgGU" rel="nofollow">Watch Deliverable 1 Presentation Video</a>
@@ -59,7 +59,7 @@
 </li>
 
 
-
+<br>
 <p>Sprint 2 Presentation</p>
 <li>
 <a href="https://youtu.be/h9vrWu9_1yk" rel="nofollow">Watch Deliverable 2 Presentation Video</a>
@@ -68,7 +68,7 @@
 </li>
 
 
-
+<br>
 <p>Sprint 3 Presentation</p>
 <li>
 <a href="https://youtu.be/htQI4JABW7E" rel="nofollow">Watch Deliverable 3 Presentation Video</a>
@@ -77,7 +77,7 @@
 </li>
 
 
-
+<br>
 <p>Sprint 4 Presentation</p>
 <li>
 <a href="https://youtu.be/YrfUUPa4blA" rel="nofollow">Watch Deliverable 4 Presentation Video</a>
@@ -86,7 +86,7 @@
 </li>
 
 
-
+<br>
 <p>Sprint 5 Presentation</p>
 <li>
 <a href="https://youtu.be/YrfUUPa4blA" rel="nofollow">Watch Deliverable 5 Presentation Video</a>
