@@ -104,19 +104,12 @@
 <br>6.2  <a id="user-content-raw-url" href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%206_final.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
 </li>
 
-
 ***
-
-<p>Jira</p>
-<a href="https://curaa.atlassian.net/jira/software/projects/CURA/boards/1">Jira</a>
-
-***
-<p>Project Demo Video</p>
+<h3 align="left">Project Demo Video:</h3>
 <a href="https://youtu.be/plVeG743P3s">Play Video</a>
 
 ***
-
-<p>Technical Paper</p>
+<h3 align="left">Technical Paper:</h3>
 <a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Tech%20Paper.docx">View Technical Paper</a>
 ***
 <h3 align="left">Team Agreement:</h3>
