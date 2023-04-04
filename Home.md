@@ -104,6 +104,14 @@
 <br>6.2  <a id="user-content-raw-url" href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%206_final.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
 </li>
 
+<br>
+<p>Sprint 7 Presentation</p>
+<li>
+<a href="https://youtu.be/RZ4XZt9B-fc" rel="nofollow">Watch Deliverable 7 Presentation Video</a>
+<br>6.1  <a href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%207_finall.pdf">View Deliverable 7 Presentation Slides as PDF</a>
+<br>6.2  <a id="user-content-raw-url" href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%207_final.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
+</li>
+
 ***
 <h3 align="left">Project Demo Video:</h3>
 <a href="https://youtu.be/plVeG743P3s">Play Video</a>
