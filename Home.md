@@ -118,9 +118,9 @@
   </tr>
   <tr>
     <td>Sprint 3</td>
-    <td><a href="Presentation Video">Presentation Video</a></td>
-    <td><a href="Deliverable PPT">Deliverable PPT</a></td>
-    <td><a href="Downloadable PDF">PDF link</a></td>
+    <td><a href="https://youtu.be/htQI4JABW7E" rel="nofollow">Presentation Video</a></td>
+    <td><a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%203.11.pptx">Presentation link</a></td>
+    <td><a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%203.11.pdf">PDF link</a></td>
     <td><a href="Demo Video">Demo Video</a></td>
     <td>11/23/22</td>
   </tr>
