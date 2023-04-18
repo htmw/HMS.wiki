@@ -180,7 +180,7 @@
     <td>Sprint 5</td>
     <td><a href="Presentation Video">Presentation Video</a></td>
     <td><a href="Deliverable PPT">Deliverable PPT</a></td>
-    <td><a href="Downloadable PDF">Downloadable PDF</a></td>
+    <td><a href="Downloadable PDF">PDF link</a></td>
     <td><a href="Demo Video">Demo Video</a></td>
     <td>02/07/2023</td>
   </tr>
@@ -188,7 +188,7 @@
     <td>Sprint 6</td>
     <td><a href="Presentation Video">Presentation Video</a></td>
     <td><a href="Deliverable PPT">Deliverable PPT</a></td>
-    <td><a href="Downloadable PDF">Downloadable PDF</a></td>
+    <td><a href="Downloadable PDF">PDF link</a></td>
     <td><a href="Demo Video">Demo Video</a></td>
     <td>03/07/2023</td>
   </tr>
@@ -196,7 +196,7 @@
     <td>Sprint 7</td>
     <td><a href="Presentation Video">Presentation Video</a></td>
     <td><a href="Deliverable PPT">Deliverable PPT</a></td>
-    <td><a href="Downloadable PDF">Downloadable PDF</a></td>
+    <td><a href="Downloadable PDF">PDF link</a></td>
     <td><a href="Demo Video">Demo Video</a></td>
     <td>04/04/2023</td>
   </tr>
