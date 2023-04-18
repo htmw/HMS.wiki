@@ -112,7 +112,7 @@
     <td>Sprint 2</td>
     <td><a href="https://youtu.be/h9vrWu9_1yk" rel="nofollow">Presentation Video</a></td>
     <td><a href="id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Sprint%202.0.pptx">Deliverable PPT</a></td>
-    <td><a href=""https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Sprint%202.0.pdf">PDF link</a></td>
+    <td><a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Sprint%202.0.pdf">PDF link</td>
     <td><a href="Demo Video">Demo Video</a></td>
     <td>10/26/22</td>
   </tr>
