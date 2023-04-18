@@ -357,6 +357,12 @@
 <h3 align="left">Project Demo Video:</h3>
 <a href="https://youtu.be/plVeG743P3s">Play Video</a>
 
+
+***
+
+<h3 align="left">Project Deployment manual:</h3>
+<a href="">Manual link</a>
+
 ***
 <h3 align="left">Technical Paper:</h3>
 <a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Tech%20Paper.docx">View Technical Paper</a>
