@@ -97,7 +97,6 @@
     <th>Watch Presentation on Youtube</th>
     <th>Download Presentation</th>
     <th>Download PDF </th>
-
     <th>Watch Demo on Youtube</th>
     <th>Due Date</th>
   </tr>
