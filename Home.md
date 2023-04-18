@@ -126,7 +126,7 @@
   </tr>
   <tr>
     <td>Sprint 4</td>
-    <td><<a href="https://youtu.be/YrfUUPa4blA" rel="nofollow">Presentation Video</a></td>
+    <td><a href="https://youtu.be/YrfUUPa4blA" rel="nofollow">Presentation Video</a></td>
     <td><a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%204.1.pptx">Presentation link</a></td>
     <td><a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%204.1.pdf">PDF link</a></td>
     <td><a href="Demo Video">Demo Video</a></td>
