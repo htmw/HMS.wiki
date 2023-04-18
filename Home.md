@@ -57,34 +57,23 @@
 <table>
   <tr>
     <th>Coding Languages</th>
-    <th>Databases</th>
-    <th>Tools</th>
   </tr>
   <tr>
     <td>React Js</td>
-    <td>MongoDB</td>
   </tr>
   <tr>
     <td>PHP</td>
-    <td>MySQL</td>
-    <td>Visual Studio Code</td>
   </tr>
   <tr>
     <td>JavaScript</td>
-    <td>JIRA</td>
   </tr>
   <tr>
     <td>HTML5</td>
-    <td></td>
-    <td>Slack</td>
   </tr>
   <tr>
     <td>CSS</td>
-    <td></td>
-    <td>GitHub</td>
   </tr>
 </table>
-
 
 
 
