@@ -5,9 +5,7 @@
 ***
 
 <h1 align="left">Project Description</h1>
-<p>The project Hospital Management System includes patient registration, data storage in the system, and computerized billing in the pharmacy and labs. The web application has the capability of assigning a unique id to each patient and automatically storing the details of each patient and staff member. It has a search function to determine the current status of each room. Using the id, the user can look up a doctor's availability and patient information. 
-
-</p>
+<p>The project CURA is a hospital management system which helps to automate routine tasks, optimize staff coordination, improve communication, distribute the workload, store different types of information, and provide financial and HR management. For patients, who want to book an appointment, the CURA is a web app that provides a hassle-less opportunity to book an appointment with doctor, unlike the traditional way where we had total or text and ask for doctor's availability. Our CURA app is a tool that collects data about patients, doctor, staff, hospital administrative details one software. For doctors, it helps them see their appointment list of patients and schedule his duties at hospital.</p>
 
 ***
 <h1 align="left">Team Members</h1>
