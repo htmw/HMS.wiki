@@ -112,6 +112,96 @@
 <br>7.2  <a id="user-content-raw-url" href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%207_final.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
 </li>
 
+
+<table>
+  <tr>
+    <th>Sprint/Deliverable Number</th>
+    <th>Watch Presentation on Youtube</th>
+    <th>Download Presentation</th>
+    <th>Watch Demo on Youtube</th>
+    <th>Due Date</th>
+  </tr>
+  <tr>
+    <td>Sprint 5/Deliverable 5</td>
+    <td><a href="Presentation Video">Presentation Video</a></td>
+    <td><a href="Deliverable PPT">Deliverable PPT</a></td>
+    <td><a href="Demo Video">Demo Video</a></td>
+    <td>02/07/2023</td>
+  </tr>
+  <tr>
+    <td>Sprint 6/Deliverable 6</td>
+    <td><a href="Presentation Video">Presentation Video</a></td>
+    <td><a href="Deliverable PPT">Deliverable PPT</a></td>
+    <td><a href="Demo Video">Demo Video</a></td>
+    <td>03/07/2023</td>
+  </tr>
+  <tr>
+    <td>Sprint 7/Deliverable 7</td>
+    <td><a href="Presentation Video">Presentation Video</a></td>
+    <td><a href="Deliverable PPT">Deliverable PPT</a></td>
+    <td><a href="Demo Video">Demo Video</a></td>
+    <td>04/04/2023</td>
+  </tr>
+  <tr>
+    <td>Sprint 8/Deliverable 8</td>
+    <td>In Progress...</td>
+    <td>In Progress...</td>
+    <td>In Progress...</td>
+    <td>05/09/2023</td>
+  </tr>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ***
 <h3 align="left">Project Demo Video:</h3>
 <a href="https://youtu.be/plVeG743P3s">Play Video</a>
