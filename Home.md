@@ -103,7 +103,7 @@
   <tr>
     <td>Sprint 1</td>
     <td><a href="https://youtu.be/f2jrdA6GgGU" rel="nofollow"> Watch Presentation Video</a></td>
-    <a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20HMS.pptx">Presentation link</a>
+    <td><a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20HMS.pptx">Presentation link</a></td>
     <td><a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20HMS.pdf">PDF link</a></td>
     <td>NA</td>
     <td>09/28/22</td>
