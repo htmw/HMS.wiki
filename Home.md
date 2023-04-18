@@ -102,39 +102,6 @@
 
 
 <br>
-<p>Sprint 1 Presentation</p>
-
-   <li><a href="https://youtu.be/f2jrdA6GgGU" rel="nofollow">Watch Deliverable 1 Presentation Video</a>
-   <br>1.1<a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20HMS.pdf">View Deliverable 1 Presentation Slides as     PDF</a>
-   <br>1.2<a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20HMS.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a></li>
-
-
-
-<br>
-<p>Sprint 2 Presentation</p>
-<li>
-<a href="https://youtu.be/h9vrWu9_1yk" rel="nofollow">Watch Deliverable 2 Presentation Video</a>
-<br>2.1<a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Sprint%202.0.pdf">View Deliverable 2 Presentation Slides as PDF</a>
-<br>2.2<a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Sprint%202.0.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-</li>
-
-
-<br>
-<p>Sprint 3 Presentation</p>
-<li>
-<a href="https://youtu.be/htQI4JABW7E" rel="nofollow">Watch Deliverable 3 Presentation Video</a>
-<br>3.1  <a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%203.11.pdf">View Deliverable 3 Presentation Slides as PDF</a>
-<br>3.2  <a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%203.11.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
-</li>
-
-
-<br>
-<p>Sprint 4 Presentation</p>
-<li>
-<a href="https://youtu.be/YrfUUPa4blA" rel="nofollow">Watch Deliverable 4 Presentation Video</a>
-<br>4.1  <a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%204.1.pdf">View Deliverable 4 Presentation Slides as PDF</a>
-<br>4.2  <a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%204.1.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
-</li>
 
 
 
@@ -235,28 +202,7 @@
 <h2>CS692 - Spring 2023 Deliverables</h2>
 
 <br>
-<p>Sprint 5 Presentation</p>
-<li>
-<a href="https://youtu.be/fNIca910vLU" rel="nofollow">Watch Deliverable 5 Presentation Video</a>
-<br>5.1  <a href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%205%20Final.pdf">View Deliverable 5 Presentation Slides as PDF</a>
-<br>5.2  <a id="user-content-raw-url" href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%205%20Final.pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
-</li>
 
-<br>
-<p>Sprint 6 Presentation</p>
-<li>
-<a href="https://youtu.be/9i_0Ih98MMU" rel="nofollow">Watch Deliverable 6 Presentation Video</a>
-<br>6.1  <a href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%206_final.pdf">View Deliverable 6 Presentation Slides as PDF</a>
-<br>6.2  <a id="user-content-raw-url" href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%206_final.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
-</li>
-
-<br>
-<p>Sprint 7 Presentation</p>
-<li>
-<a href="https://youtu.be/RZ4XZt9B-fc" rel="nofollow">Watch Deliverable 7 Presentation Video</a>
-<br>7.1  <a href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%207_finall.pdf">View Deliverable 7 Presentation Slides as PDF</a>
-<br>7.2  <a id="user-content-raw-url" href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%207_final.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
-</li>
 
 
 <table>
