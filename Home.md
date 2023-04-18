@@ -91,7 +91,45 @@
 
 
 
+<table>
+  <tr>
+    <th>Sprint Number</th>
+    <th>Watch Presentation on Youtube</th>
+    <th>Download Presentation</th>
+    <th>Download PDF </th>
 
+    <th>Watch Demo on Youtube</th>
+    <th>Due Date</th>
+  </tr>
+  <tr>
+    <td>Sprint 1/Deliverable 1</td>
+    <td><a href="Presentation Video">Presentation Video</a></td>
+    <td><a href="Deliverable PPT">Deliverable PPT</a></td>
+    <td>NA</td>
+    <td>09/28/22</td>
+  </tr>
+  <tr>
+    <td>Sprint 2/Deliverable 2</td>
+    <td><a href="Presentation Video">Presentation Video</a></td>
+    <td><a href="Deliverable PPT">Deliverable PPT</a></td>
+    <td><a href="Demo Video">Demo Video</a></td>
+    <td>10/26/22</td>
+  </tr>
+  <tr>
+    <td>Sprint 3/Deliverable 3</td>
+    <td><a href="Presentation Video">Presentation Video</a></td>
+    <td><a href="Deliverable PPT">Deliverable PPT</a></td>
+    <td><a href="Demo Video">Demo Video</a></td>
+    <td>11/23/22</td>
+  </tr>
+  <tr>
+    <td>Sprint 4/Deliverable 4</td>
+    <td><a href="Presentation Video">Presentation Video</a></td>
+    <td><a href="Deliverable PPT">Deliverable PPT</a></td>
+    <td><a href="Demo Video">Demo Video</a></td>
+    <td>12/21/22</td>
+  </tr>
+</table>
 
 
 
