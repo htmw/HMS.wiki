@@ -117,7 +117,7 @@
     <td>10/26/22</td>
   </tr>
   <tr>
-    <td>Sprint 3/</td>
+    <td>Sprint 3</td>
     <td><a href="Presentation Video">Presentation Video</a></td>
     <td><a href="Deliverable PPT">Deliverable PPT</a></td>
     <td><a href="Downloadable PDF">PDF link</a></td>
