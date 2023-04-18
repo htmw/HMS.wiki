@@ -182,7 +182,7 @@
     <td><a href="Deliverable PPT">Deliverable PPT</a></td>
     <td><a href="Downloadable PDF">PDF link</a></td>
     <td><a href="Demo Video">Demo Video</a></td>
-    <td>02-07-23</td>
+    <td>02/07/23</td>
   </tr>
   <tr>
     <td>Sprint 6</td>
@@ -190,7 +190,7 @@
     <td><a href="Deliverable PPT">Deliverable PPT</a></td>
     <td><a href="Downloadable PDF">PDF link</a></td>
     <td><a href="Demo Video">Demo Video</a></td>
-    <td>03-07-23</td>
+    <td>03/07/23</td>
   </tr>
   <tr>
     <td>Sprint 7</td>
@@ -198,7 +198,7 @@
     <td><a href="Deliverable PPT">Deliverable PPT</a></td>
     <td><a href="Downloadable PDF">PDF link</a></td>
     <td><a href="Demo Video">Demo Video</a></td>
-    <td>04-04-23</td>
+    <td>04/04/23</td>
   </tr>
   <tr>
     <td>Sprint 8</td>
@@ -206,7 +206,7 @@
     <td>In Progress...</td>
     <td><a href="Downloadable PDF">PDF link</a></td>
     <td>In Progress...</td>
-    <td>05-09-23</td>
+    <td>05/09/23</td>
   </tr>
 </table>
 
