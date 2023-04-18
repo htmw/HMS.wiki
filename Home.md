@@ -54,28 +54,6 @@
 
 
 
-<table>
-  <tr>
-    <th>Coding Languages</th>
-  </tr>
-  <tr>
-    <td>React Js</td>
-  </tr>
-  <tr>
-    <td>PHP</td>
-  </tr>
-  <tr>
-    <td>JavaScript</td>
-  </tr>
-  <tr>
-    <td>HTML5</td>
-  </tr>
-  <tr>
-    <td>CSS</td>
-  </tr>
-</table>
-
-
 
 
 
