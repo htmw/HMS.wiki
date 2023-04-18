@@ -172,6 +172,7 @@
     <th>Sprint/Deliverable Number</th>
     <th>Watch Presentation on Youtube</th>
     <th>Download Presentation</th>
+    <th>Download PDF </th>
     <th>Watch Demo on Youtube</th>
     <th>Due Date</th>
   </tr>
@@ -179,6 +180,7 @@
     <td>Sprint 5/Deliverable 5</td>
     <td><a href="Presentation Video">Presentation Video</a></td>
     <td><a href="Deliverable PPT">Deliverable PPT</a></td>
+    <td><a href="Downloadable PDF">Downloadable PDF</a></td>
     <td><a href="Demo Video">Demo Video</a></td>
     <td>02/07/2023</td>
   </tr>
@@ -186,6 +188,7 @@
     <td>Sprint 6/Deliverable 6</td>
     <td><a href="Presentation Video">Presentation Video</a></td>
     <td><a href="Deliverable PPT">Deliverable PPT</a></td>
+    <td><a href="Downloadable PDF">Downloadable PDF</a></td>
     <td><a href="Demo Video">Demo Video</a></td>
     <td>03/07/2023</td>
   </tr>
@@ -193,6 +196,7 @@
     <td>Sprint 7/Deliverable 7</td>
     <td><a href="Presentation Video">Presentation Video</a></td>
     <td><a href="Deliverable PPT">Deliverable PPT</a></td>
+    <td><a href="Downloadable PDF">Downloadable PDF</a></td>
     <td><a href="Demo Video">Demo Video</a></td>
     <td>04/04/2023</td>
   </tr>
@@ -200,6 +204,7 @@
     <td>Sprint 8/Deliverable 8</td>
     <td>In Progress...</td>
     <td>In Progress...</td>
+    <td><a href="Downloadable PDF">Downloadable PDF</a></td>
     <td>In Progress...</td>
     <td>05/09/2023</td>
   </tr>
