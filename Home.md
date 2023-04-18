@@ -52,11 +52,11 @@
 
 <br>
 <p>Sprint 1 Presentation</p>
-<ol>
+
    <li><a href="https://youtu.be/f2jrdA6GgGU" rel="nofollow">Watch Deliverable 1 Presentation Video</a></li>
    <li><br>1.1<a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20HMS.pdf">View Deliverable 1 Presentation Slides as     PDF</a></li>
    <li><br>1.2<a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20HMS.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a></li>
-</ol>
+
 
 
 <br>
