@@ -13,7 +13,7 @@
 
 <h1 align="left">Problem Statement </h1>
 
-<p>   Most hospitals are still facing several challenges with Hospital Management System because some of them are still using manual processes, while those who are using computerized method are also facing the challenge of adjusting to it. Like:
+<p>Most hospitals are still facing several challenges with Hospital Management System because some of them are still using manual processes, while those who are using computerized method are also facing the challenge of adjusting to it. Like:
 •The high cost of software development and deployment.<br>
 •Complex design in terms of User Interface and User Experience (UI/UX Design).<br>
 •Fear of data security breach.<br>
