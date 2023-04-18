@@ -309,6 +309,9 @@
 ***
 <h3 align="left">Technical Paper:</h3>
 <a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Tech%20Paper.docx">View Technical Paper</a>
+
+
+
 ***
 <h3 align="left">Team Agreement:</h3>
 <a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/TEAM%20PROJECT%20AGREEMENT.pdf" rel="nofollow">Team Project Agreement</a>
