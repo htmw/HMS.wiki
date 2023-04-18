@@ -67,7 +67,7 @@
 
 <img src="https://github.com/htmw/HMS/blob/bc27efa06eb0e505b0e114fd6e3c342d49e781be/cucumber.png" alt="php" width="150" height="150"/> 
 
-<img src="https://github.com/htmw/HMS/blob/bc27efa06eb0e505b0e114fd6e3c342d49e781be/jira.png" alt="php" width="150" height="150"/>
+<img src="https://github.com/htmw/HMS/blob/bc27efa06eb0e505b0e114fd6e3c342d49e781be/jira.png" alt="php" width="200" height="150"/>
 <img src="https://github.com/htmw/HMS/blob/bc27efa06eb0e505b0e114fd6e3c342d49e781be/postman.png" alt="php" width="150" height="150"/>
  <img src="https://github.com/htmw/HMS/blob/bc27efa06eb0e505b0e114fd6e3c342d49e781be/VSC.png" alt="php" width="150" height="150"/>                                                                 
 
