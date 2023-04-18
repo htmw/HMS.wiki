@@ -7,6 +7,17 @@
 <h1 align="left">Project Description</h1>
 <p>The project CURA is a hospital management system which helps to automate routine tasks, optimize staff coordination, improve communication, distribute the workload, store different types of information, and provide financial and HR management. For patients, who want to book an appointment, the CURA is a web app that provides a hassle-less opportunity to book an appointment with doctor, unlike the traditional way where we had total or text and ask for doctor's availability. Our CURA app is a tool that collects data about patients, doctor, staff, hospital administrative details one software. For doctors, it helps them see their appointment list of patients and schedule his duties at hospital.</p>
 
+
+
+***
+
+
+
+<p>hey </p>
+
+
+
+
 ***
 <h1 align="left">Team Members</h1>
 <table border="0" cellspacing="0" cellpadding="0" role="table">
