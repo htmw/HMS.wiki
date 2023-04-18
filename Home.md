@@ -245,7 +245,7 @@
     <td>Sprint 8</td>
     <td>In Progress...</td>
     <td>In Progress...</td>
-    <td><a href="Downloadable PDF">PDF link</a></td>
+    <td><a href="Downloadable PDF">In Progress...</a></td>
     <td>In Progress...</td>
     <td>05/09/23</td>
   </tr>
