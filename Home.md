@@ -74,7 +74,7 @@
 
 <img src="https://github.com/htmw/HMS/blob/bc27efa06eb0e505b0e114fd6e3c342d49e781be/jira.png" alt="php" width="230" height="100"/>
 <img src="https://github.com/htmw/HMS/blob/bc27efa06eb0e505b0e114fd6e3c342d49e781be/postman.png" alt="php" width="100" height="100"/>
- <img src="https://github.com/htmw/HMS/blob/bc27efa06eb0e505b0e114fd6e3c342d49e781be/VSC.png" alt="php" width="100" height="100"/>                                                                 
+                                                                
 
 </p>
 
