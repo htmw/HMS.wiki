@@ -1,3 +1,6 @@
+
+<h2> Welcome to CS691 & CS692 -- Capstone project wiki !
+
 ![MasterHead](https://admin.codiant.com/uploads/blog/hospital-mangement-software.jpg)
 <h1 align="center">Cura</h1>
 <h3 align="center">We Care For You</h3>
