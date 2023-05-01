@@ -56,7 +56,7 @@
 
 ***
 <h1 align="left">Project Design</h1>
-<p>HMS is a simple yet powerful web-based management system, Doctors can manage their schedules, and delegate tasks in a blink of an eye, as well as patients, can benefit from this handy tool, which helps to organize doctor visits and reminders in a convenient way. With HMS each tool is connected to the internet and controlled by the supervisor to streamline the process.</p>
+<p>HMS is a simple yet powerful web-based management system, Admin can manage the whole management of the hospital, and delegate tasks in a blink of an eye, patients, can benefit from this handy tool, which helps to organize doctor visits and reminders in a convenient way. With HMS each tool is connected to the internet and controlled by the supervisor to streamline the process.</p>
 
 ***
 
@@ -307,17 +307,17 @@
 </table>
 
 <h2> Sprint Burndown Charts and Completed Tasks </h2>
-<a href="https://youtu.be/plVeG743P3s">Sprint 1 completed tasks</a><br>
-<a href="https://youtu.be/plVeG743P3s">Sprint 2 burndown charts and completed tasks</a><br>
-<a href="https://youtu.be/plVeG743P3s">Sprint 3 burndown charts and completed tasks</a><br>
-<a href="https://youtu.be/plVeG743P3s">Sprint 4 burndown charts and completed tasks</a><br>
+<a href="https://youtu.be/plVeG743P3s">Sprint 5 completed tasks</a><br>
+<a href="https://youtu.be/plVeG743P3s">Sprint 6 burndown charts and completed tasks</a><br>
+<a href="https://youtu.be/plVeG743P3s">Sprint 7 burndown charts and completed tasks</a><br>
+<a href="https://youtu.be/plVeG743P3s">Sprint 8 burndown charts and completed tasks</a><br>
 
 
 <h2> Sprint retrospectives </h2>
-<a href="https://youtu.be/plVeG743P3s">Sprint 1 retrospectives</a><br>
-<a href="https://youtu.be/plVeG743P3s">Sprint 2 retrospectives</a><br>
-<a href="https://youtu.be/plVeG743P3s">Sprint 3 retrospectives</a><br>
-<a href="https://youtu.be/plVeG743P3s">Sprint 4 retrospectives</a><br>
+<a href="https://youtu.be/plVeG743P3s">Sprint 5 retrospectives</a><br>
+<a href="https://youtu.be/plVeG743P3s">Sprint 6 retrospectives</a><br>
+<a href="https://youtu.be/plVeG743P3s">Sprint 7 retrospectives</a><br>
+<a href="https://youtu.be/plVeG743P3s">Sprint 8 retrospectives</a><br>
 
 <h2> Team Work Agreement  </h2>
 <a href="https://youtu.be/plVeG743P3s">Team working agreement as PDF</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Team working agreement as Word document</a>
