@@ -186,20 +186,20 @@
 
 
 <h2> Sprint Burndown Charts and Completed Tasks </h2>
-<a href="https://youtu.be/plVeG743P3s">Sprint 1 completed tasks</a><br>
-<a href="https://youtu.be/plVeG743P3s">Sprint 2 burndown charts and completed tasks</a><br>
-<a href="https://youtu.be/plVeG743P3s">Sprint 3 burndown charts and completed tasks</a><br>
-<a href="https://youtu.be/plVeG743P3s">Sprint 4 burndown charts and completed tasks</a><br>
+<a href="https://youtu.be/plVeG743P3s">Sprint 1 completed tasks</a><span>N/A</span><br>
+<a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/burndown%20chart%20sprint%202.png">Sprint 2 burndown charts and completed tasks</a><br>
+<a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/burndown%20chart%20sprint%203.png">Sprint 3 burndown charts and completed tasks</a><br>
+<a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/burndown%20chart%20sprint%204.png">Sprint 4 burndown charts and completed tasks</a><br>
 
 
 <h2> Sprint retrospectives </h2>
-<a href="https://youtu.be/plVeG743P3s">Sprint 1 retrospectives</a><br>
-<a href="https://youtu.be/plVeG743P3s">Sprint 2 retrospectives</a><br>
-<a href="https://youtu.be/plVeG743P3s">Sprint 3 retrospectives</a><br>
-<a href="https://youtu.be/plVeG743P3s">Sprint 4 retrospectives</a><br>
+<a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/sprint%20retro%201.pptx">Sprint 1 retrospectives</a><br>
+<a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/sprint%202%20retro.pptx">Sprint 2 retrospectives</a><br>
+<a href="hhttps://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/sprint%20retro%203.png">Sprint 3 retrospectives</a><br>
+<a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/sprint%20retro%204.png">Sprint 4 retrospectives</a><br>
 
-<h2> Team Work Agreement  </h2>
-<a href="https://youtu.be/plVeG743P3s">Team working agreement as PDF</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Team working agreement as Word document</a>
+h2> Team Work Agreement  </h2>
+<a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/TeamPictures/TEAM%20PROJECT%20AGREEMENT.pdf">Team working agreement as PDF</a><span>|</span><a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/TeamPictures/TEAM%20PROJECT%20AGREEMENT.docx">Team working agreement as Word document</a>
 
 
 ***
@@ -307,20 +307,20 @@
 </table>
 
 <h2> Sprint Burndown Charts and Completed Tasks </h2>
-<a href="https://youtu.be/plVeG743P3s">Sprint 5 burndown charts and completed tasks</a><br>
-<a href="https://youtu.be/plVeG743P3s">Sprint 6 burndown charts and completed tasks</a><br>
-<a href="https://youtu.be/plVeG743P3s">Sprint 7 burndown charts and completed tasks</a><br>
+<a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/burndown%20chart%20sprint%205.png">Sprint 5 burndown charts and completed tasks</a><br>
+<a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/burndown%20chart%20sprint%206.png">Sprint 6 burndown charts and completed tasks</a><br>
+<a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/burndown%20chart%20sprint%207.png">Sprint 7 burndown charts and completed tasks</a><br>
 <a href="https://youtu.be/plVeG743P3s">Sprint 8 burndown charts and completed tasks</a><br>
 
 
 <h2> Sprint retrospectives </h2>
-<a href="https://youtu.be/plVeG743P3s">Sprint 5 retrospectives</a><br>
-<a href="https://youtu.be/plVeG743P3s">Sprint 6 retrospectives</a><br>
-<a href="https://youtu.be/plVeG743P3s">Sprint 7 retrospectives</a><br>
+<a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/sprint%20retro%205.png">Sprint 5 retrospectives</a><br>
+<a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/sprint%206%20retro.pptx">Sprint 6 retrospectives</a><br>
+<a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/sprint%207%20retro.pptx">Sprint 7 retrospectives</a><br>
 <a href="https://youtu.be/plVeG743P3s">Sprint 8 retrospectives</a><br>
 
 <h2> Team Work Agreement  </h2>
-<a href="https://youtu.be/plVeG743P3s">Team working agreement as PDF</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Team working agreement as Word document</a>
+<a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/TeamPictures/TEAM%20PROJECT%20AGREEMENT.pdf">Team working agreement as PDF</a><span>|</span><a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/TeamPictures/TEAM%20PROJECT%20AGREEMENT.docx">Team working agreement as Word document</a>
 
 ***
 
