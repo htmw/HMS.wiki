@@ -343,8 +343,8 @@
 
 <h3> Product personas </h3>
 
-<a href="https://youtu.be/plVeG743P3s">Persona 1 </a>
-<a href="https://youtu.be/plVeG743P3s">Persona 2 </a>
+<a href="https://youtu.be/plVeG743P3s">Persona 1 </a><br>
+<a href="https://youtu.be/plVeG743P3s">Persona 2 </a><br>
 <a href="https://youtu.be/plVeG743P3s">Persona 3 </a>
 
 <h3> Userstories </h3>
