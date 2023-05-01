@@ -328,8 +328,9 @@
 
 
 
-<a href="https://github.com/htmw/HMS/blob/b968149213f76fac9d68ce578af393b12eb99760/Diagrams/ER%20diagram.png">ER diagram</a><span>|</span><a href="https://github.com/htmw/HMS/blob/b968149213f76fac9d68ce578af393b12eb99760/Diagrams/class%20diagram%20.png">Class Diagram</a>
-<a href="https://github.com/htmw/HMS/blob/b968149213f76fac9d68ce578af393b12eb99760/Diagrams/conceptual%20architectural%20diagram.png">Conceptual Architectural Design</a><span>|</span>
+<a href="https://github.com/htmw/HMS/blob/b968149213f76fac9d68ce578af393b12eb99760/Diagrams/ER%20diagram.png">ER diagram</a>
+<a href="https://github.com/htmw/HMS/blob/b968149213f76fac9d68ce578af393b12eb99760/Diagrams/class%20diagram%20.png">Class Diagram</a>
+<a href ="https://github.com/htmw/HMS/blob/b968149213f76fac9d68ce578af393b12eb99760/Diagrams/conceptual%20architectural%20diagram.png">Conceptual Architectural Design</a>
 
 
 <a href="https://github.com/htmw/HMS/blob/b968149213f76fac9d68ce578af393b12eb99760/Diagrams/dataflow%20diagram%20level%200%20.png">Data Flow Diagram Level 0</a>
@@ -338,15 +339,7 @@
 
 <a href="https://github.com/htmw/HMS/blob/b968149213f76fac9d68ce578af393b12eb99760/Diagrams/state%20diagram.png">State Diagram</a>
 
-<br>
-<br>
-<br>
-<span>|</span><a href="https://youtu.be/plVeG743P3s">Data Flow Diagram Level 0</a>
-<a href="https://youtu.be/plVeG743P3s">Data Flow Diagram Level 1</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Diagram Representing Modular Design</a>
-<a href="https://youtu.be/plVeG743P3s"> Sequence Diagram</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Admin Sequence Diagram</a>
-<a href="https://youtu.be/plVeG743P3s"> User Sequence Diagram</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Diagram Representing Modular Design</a>
-<a href="https://youtu.be/plVeG743P3s"> Entity Relationship Diagram (ERD)</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Use Case Diagram </a>
-<a href="https://youtu.be/plVeG743P3s"> Object Detection - Network Architecture</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Object Detection - Working of Architecture </a>
+<
 
 ***
 
