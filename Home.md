@@ -337,9 +337,9 @@
 
 <h3> Product personas </h3>
 
-<a href="https://youtu.be/plVeG743P3s">Persona 1 </a><br>
-<a href="https://youtu.be/plVeG743P3s">Persona 2 </a><br>
-<a href="https://youtu.be/plVeG743P3s">Persona 3 </a>
+<a href="https://github.com/htmw/HMS/blob/6cd743818e525fcd4584cbf158fcea29264bc170/Personas/Persona%201.png">Persona 1 </a><br>
+<a href="https://github.com/htmw/HMS/blob/6cd743818e525fcd4584cbf158fcea29264bc170/Personas/Persona%202.png">Persona 2 </a><br>
+<a href="https://github.com/htmw/HMS/blob/6cd743818e525fcd4584cbf158fcea29264bc170/Personas/Persona%203.png">Persona 3 </a>
 
 <h3> Userstories </h3>
 <a href="https://youtu.be/plVeG743P3s">View userstories</a>
