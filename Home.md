@@ -195,7 +195,7 @@
 <h2> Sprint retrospectives </h2>
 <a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/sprint%20retro%201.pptx">Sprint 1 retrospectives</a><br>
 <a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/sprint%202%20retro.pptx">Sprint 2 retrospectives</a><br>
-<a href="hhttps://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/sprint%20retro%203.png">Sprint 3 retrospectives</a><br>
+<a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/sprint%20retro%203.png">Sprint 3 retrospectives</a><br>
 <a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/sprint%20retro%204.png">Sprint 4 retrospectives</a><br>
 
 <h2> Team Working Agreement  </h2><br>
@@ -321,7 +321,6 @@
 
 <h2> Team Working Agreement  </h2><br>
 <a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/TeamPictures/TEAM%20PROJECT%20AGREEMENT.pdf">Team working agreement as PDF</a><span>|</span><a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/TeamPictures/TEAM%20PROJECT%20AGREEMENT.docx">Team working agreement as Word document</a>
-
 
 ***
 
