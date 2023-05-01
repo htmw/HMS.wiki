@@ -186,18 +186,6 @@
 
 ***
 
-<h2>Diagrams</h2>
-
-
-
-<a href="https://youtu.be/plVeG743P3s">Architectural Design</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Conceptual Architecture Diagram</a>
-<a href="https://youtu.be/plVeG743P3s">Control Flow Diagram</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Data Flow Diagram Level 0</a>
-<a href="https://youtu.be/plVeG743P3s">Control Flow Diagram</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Data Flow Diagram Level 0</a>
-<a href="https://youtu.be/plVeG743P3s">Data Flow Diagram Level 1</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Diagram Representing Modular Design</a>
-<a href="https://youtu.be/plVeG743P3s"> Sequence Diagram</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Admin Sequence Diagram</a>
-<a href="https://youtu.be/plVeG743P3s"> User Sequence Diagram</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Diagram Representing Modular Design</a>
-<a href="https://youtu.be/plVeG743P3s"> Entity Relationship Diagram (ERD)</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Use Case Diagram </a>
-<a href="https://youtu.be/plVeG743P3s"> Object Detection - Network Architecture</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Object Detection - Working of Architecture </a>
 
 
  
@@ -251,8 +239,6 @@
 
 
 
-
-***
 <h2>CS692 - Spring 2023 Deliverables</h2>
 
 <br>
@@ -317,6 +303,25 @@
 
 <h2> Team Work Agreement  </h2>
 <a href="https://youtu.be/plVeG743P3s">Team working agreement as PDF</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Team working agreement as Word document</a>
+
+***
+
+<h2>Diagrams</h2>
+
+
+
+<a href="https://youtu.be/plVeG743P3s">Architectural Design</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Conceptual Architecture Diagram</a>
+<a href="https://youtu.be/plVeG743P3s">Control Flow Diagram</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Data Flow Diagram Level 0</a>
+<a href="https://youtu.be/plVeG743P3s">Control Flow Diagram</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Data Flow Diagram Level 0</a>
+<a href="https://youtu.be/plVeG743P3s">Data Flow Diagram Level 1</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Diagram Representing Modular Design</a>
+<a href="https://youtu.be/plVeG743P3s"> Sequence Diagram</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Admin Sequence Diagram</a>
+<a href="https://youtu.be/plVeG743P3s"> User Sequence Diagram</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Diagram Representing Modular Design</a>
+<a href="https://youtu.be/plVeG743P3s"> Entity Relationship Diagram (ERD)</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Use Case Diagram </a>
+<a href="https://youtu.be/plVeG743P3s"> Object Detection - Network Architecture</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Object Detection - Working of Architecture </a>
+
+***
+
+
 
 
 
