@@ -181,7 +181,7 @@
 <a href="https://youtu.be/plVeG743P3s">Sprint 4 retrospectives</a><br>
 
 <h2> Team Work Agreement  </h2>
-<a href="https://youtu.be/plVeG743P3s">Team working agreement as PDF</a><br><a href="https://youtu.be/plVeG743P3s">Team working agreement as Word document</a>
+<a href="https://youtu.be/plVeG743P3s">Team working agreement as PDF</a><p>|</p><a href="https://youtu.be/plVeG743P3s">Team working agreement as Word document</a>
 
 
 
