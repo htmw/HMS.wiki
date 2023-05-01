@@ -351,10 +351,10 @@
 <a href="https://youtu.be/plVeG743P3s">View userstories</a>
 
 <h3> Acceptance criteria </h3>
-<a href="https://youtu.be/plVeG743P3s">View cceptance criteria </a>
+<a href="https://youtu.be/plVeG743P3s">View acceptance criteria </a>
 
 <h3> Application testcases </h3>
-<a href="https://youtu.be/plVeG743P3s">View Application test cases</a>
+<a href="https://youtu.be/plVeG743P3s">View application test cases</a>
 
 
 
