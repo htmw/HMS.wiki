@@ -88,12 +88,12 @@
 
 
 
-***
+
 
 <h3 align="left">Project Deployment manual:</h3>
 <a href="https://github.com/htmw/HMS/blob/2ed0d0dc4201acb4efeec030dbd52438563a1d46/DeployStepsCura.docx">Manual link</a>
 
-***
+
 <h3 align="left">Technical Paper:</h3>
 <a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Tech%20Paper.docx">View Technical Paper</a>
 
