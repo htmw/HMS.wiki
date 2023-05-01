@@ -321,6 +321,8 @@
 
 <h2> Team Working Agreement  </h2><br>
 <a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/TeamPictures/TEAM%20PROJECT%20AGREEMENT.pdf">Team working agreement as PDF</a><span>|</span><a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/TeamPictures/TEAM%20PROJECT%20AGREEMENT.docx">Team working agreement as Word document</a>
+
+
 ***
 
 <h2>Diagrams</h2>
