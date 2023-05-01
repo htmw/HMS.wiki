@@ -188,7 +188,7 @@
 
 <h2>Diagrams</h2>
 
-<br>
+
 
 <a href="https://youtu.be/plVeG743P3s">Architectural Design</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Conceptual Architecture Diagram</a>
 <a href="https://youtu.be/plVeG743P3s">Control Flow Diagram</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Data Flow Diagram Level 0</a>
