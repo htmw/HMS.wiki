@@ -167,6 +167,14 @@
 </table>
 
 
+<h2> Sprint Burndown Charts and Completed Tasks </h2>
+<a href="https://youtu.be/plVeG743P3s">Sprint completed tasks</a>
+<a href="https://youtu.be/plVeG743P3s">Sprint completed tasks</a>
+<a href="https://youtu.be/plVeG743P3s">Sprint completed tasks</a>
+<a href="https://youtu.be/plVeG743P3s">Sprint completed tasks</a>
+
+
+
 
 
 
