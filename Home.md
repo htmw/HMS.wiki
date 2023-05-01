@@ -341,9 +341,24 @@
 
 <h2> Additional project artifacts </h2>
 
+<h3> Product personas </h3>
+
 <a href="https://youtu.be/plVeG743P3s">Persona 1 </a>
 <a href="https://youtu.be/plVeG743P3s">Persona 2 </a>
 <a href="https://youtu.be/plVeG743P3s">Persona 3 </a>
+
+<h3> Userstories </h3>
+<a href="https://youtu.be/plVeG743P3s">View userstories</a>
+
+<h3> Acceptance criteria </h3>
+<a href="https://youtu.be/plVeG743P3s">View cceptance criteria </a>
+
+<h3> Application testcases </h3>
+<a href="https://youtu.be/plVeG743P3s">View Application test cases</a>
+
+
+
+
 
 
 
