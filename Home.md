@@ -279,6 +279,23 @@
   </tr>
 </table>
 
+<h2> Sprint Burndown Charts and Completed Tasks </h2>
+<a href="https://youtu.be/plVeG743P3s">Sprint 1 completed tasks</a><br>
+<a href="https://youtu.be/plVeG743P3s">Sprint 2 burndown charts and completed tasks</a><br>
+<a href="https://youtu.be/plVeG743P3s">Sprint 3 burndown charts and completed tasks</a><br>
+<a href="https://youtu.be/plVeG743P3s">Sprint 4 burndown charts and completed tasks</a><br>
+
+
+<h2> Sprint retrospectives </h2>
+<a href="https://youtu.be/plVeG743P3s">Sprint 1 retrospectives</a><br>
+<a href="https://youtu.be/plVeG743P3s">Sprint 2 retrospectives</a><br>
+<a href="https://youtu.be/plVeG743P3s">Sprint 3 retrospectives</a><br>
+<a href="https://youtu.be/plVeG743P3s">Sprint 4 retrospectives</a><br>
+
+<h2> Team Work Agreement  </h2>
+<a href="https://youtu.be/plVeG743P3s">Team working agreement as PDF</a><span>|</span><a href="https://youtu.be/plVeG743P3s">Team working agreement as Word document</a>
+
+
 
 
 
