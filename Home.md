@@ -186,7 +186,7 @@
 
 
 <h2> Sprint Burndown Charts and Completed Tasks </h2>
-<a href="https://youtu.be/plVeG743P3s">Sprint 1 completed tasks</a><span>N/A</span><br>
+<a href="https://youtu.be/plVeG743P3s">Sprint 1 completed tasks</a>    <span> <span>N/A</span><br>
 <a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/burndown%20chart%20sprint%202.png">Sprint 2 burndown charts and completed tasks</a><br>
 <a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/burndown%20chart%20sprint%203.png">Sprint 3 burndown charts and completed tasks</a><br>
 <a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/burndown%20chart%20sprint%204.png">Sprint 4 burndown charts and completed tasks</a><br>
