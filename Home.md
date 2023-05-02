@@ -298,10 +298,10 @@
   </tr>
   <tr>
     <td>Sprint 8</td>
-    <td>In Progress...</td>
-    <td>In Progress...</td>
-    <td>In Progress...</td>
-    <td>In Progress...</td>
+     <td><a href="#" rel="nofollow">Presentation Video</a></td>
+    <td> <a id="user-content-raw-url" href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%208_final.pptx">Deliverable PPT</a></td>
+    <td> <a href="">PDF link</a></td>
+    <td><a href="#">Demo Video</a></td>
     <td>05/09/23</td>
   </tr>
 </table>
