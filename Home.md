@@ -163,7 +163,7 @@
     <td><a href="https://youtu.be/h9vrWu9_1yk" rel="nofollow">Presentation Video</a></td>
     <td><a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Sprint%202.0.pptx">Presentation link</a></td>
     <td><a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Sprint%202.0.pdf">PDF link</td>
-    <td><a href="https://youtu.be/plVeG743P3s">Demo Video</a></td>
+    <td><a href="https://github.com/htmw/HMS/blob/408064a452b8ec140b97b92f6c8376cdd4f42018/Diagrams/Sprint2demovideo_e%20-%20Made%20with%20Clipchamp.mp4">Demo Video</a></td>
     <td>10/26/22</td>
   </tr>
   <tr>
