@@ -171,7 +171,7 @@
     <td><a href="https://youtu.be/htQI4JABW7E" rel="nofollow">Presentation Video</a></td>
     <td><a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%203.11.pptx">Presentation link</a></td>
     <td><a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%203.11.pdf">PDF link</a></td>
-    <td><a href="https://youtu.be/plVeG743P3s">Demo Video</a></td>
+    <td><a href="https://github.com/htmw/HMS/blob/408064a452b8ec140b97b92f6c8376cdd4f42018/Diagrams/Sprint3demovideo_e%20-%20Made%20with%20Clipchamp.mp4">Demo Video</a></td>
     <td>11/23/22</td>
   </tr>
   <tr>
@@ -179,7 +179,7 @@
     <td><a href="https://youtu.be/YrfUUPa4blA" rel="nofollow">Presentation Video</a></td>
     <td><a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%204.1.pptx">Presentation link</a></td>
     <td><a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%204.1.pdf">PDF link</a></td>
-    <td><a href="https://youtu.be/plVeG743P3s">Demo Video</a></td>
+    <td><a href="https://github.com/htmw/HMS/blob/408064a452b8ec140b97b92f6c8376cdd4f42018/Diagrams/Sprint4ademovideo_e%20-%20Made%20with%20Clipchamp.mp4">Demo Video</a></td>
     <td>12/21/22</td>
   </tr>
 </table>
@@ -277,7 +277,7 @@
     <td><a href="https://youtu.be/fNIca910vLU" rel="nofollow">Presentation Video</a></td>
     <td> <a id="user-content-raw-url" href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%205%20Final.pptx">Deliverable PPT</a></td>
     <td><a href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%205%20Final.pdf">PDF link</a></td>
-    <td><a href="https://youtu.be/plVeG743P3s">Demo Video</a></td>
+    <td><a href="https://github.com/htmw/HMS/blob/408064a452b8ec140b97b92f6c8376cdd4f42018/Diagrams/Sprint5demovideo_e%20-%20Made%20with%20Clipchamp.mp4">Demo Video</a></td>
     <td>02/07/23</td>
   </tr>
   <tr>
@@ -285,7 +285,7 @@
     <td><a href="https://youtu.be/9i_0Ih98MMU" rel="nofollow">Presentation Video</a></td>
     <td> <a id="user-content-raw-url" href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%206_final.pptx">Deliverable PPT</a></td>
     <td> <a href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%206_final.pdf">PDF link</a></td>
-    <td><a href="https://youtu.be/plVeG743P3s">Demo Video</a></td>
+    <td><a href="https://github.com/htmw/HMS/blob/408064a452b8ec140b97b92f6c8376cdd4f42018/Diagrams/Sprint6demovideo_e%20-%20Made%20with%20Clipchamp.mp4">Demo Video</a></td>
     <td>03/07/23</td>
   </tr>
   <tr>
@@ -293,7 +293,7 @@
     <td><a href="https://youtu.be/RZ4XZt9B-fc" rel="nofollow">Presentation Video</a></td>
     <td> <a id="user-content-raw-url" href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%207_final.pptx">Deliverable PPT</a></td>
     <td> <a href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%207_finall.pdf">PDF link</a></td>
-    <td><a href="https://youtu.be/plVeG743P3s">Demo Video</a></td>
+    <td><a href="https://github.com/htmw/HMS/blob/408064a452b8ec140b97b92f6c8376cdd4f42018/Diagrams/Sprint7demovideo_e%20-%20Made%20with%20Clipchamp.mp4">Demo Video</a></td>
     <td>04/04/23</td>
   </tr>
   <tr>
@@ -301,7 +301,7 @@
      <td><a href="#" rel="nofollow">Presentation Video</a></td>
     <td> <a id="user-content-raw-url" href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%208_final.pptx">Deliverable PPT</a></td>
     <td> <a href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%208_final.pdf">PDF link</a></td>
-    <td><a href="#">Demo Video</a></td>
+    <td><a href="https://github.com/htmw/HMS/blob/408064a452b8ec140b97b92f6c8376cdd4f42018/Diagrams/Sprint8demovideo_e%20-%20Made%20with%20Clipchamp.mp4">Demo Video</a></td>
     <td>05/09/23</td>
   </tr>
 </table>
