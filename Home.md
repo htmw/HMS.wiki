@@ -277,7 +277,7 @@
     <td><a href="https://youtu.be/fNIca910vLU" rel="nofollow">Presentation Video</a></td>
     <td> <a id="user-content-raw-url" href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%205%20Final.pptx">Deliverable PPT</a></td>
     <td><a href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%205%20Final.pdf">PDF link</a></td>
-    <td><a href="https://github.com/htmw/HMS/blob/408064a452b8ec140b97b92f6c8376cdd4f42018/Diagrams/Sprint5demovideo_e%20-%20Made%20with%20Clipchamp.mp4">Demo Video</a></td>
+    <td><a href="https://youtu.be/fNIca910vLU">Demo Video</a></td>
     <td>02/07/23</td>
   </tr>
   <tr>
