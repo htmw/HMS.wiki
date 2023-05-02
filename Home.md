@@ -348,7 +348,7 @@
 <a href="https://youtu.be/plVeG743P3s">View acceptance criteria </a>
 
 <h3> Application testcases </h3>
-<a href="https://youtu.be/plVeG743P3s">View application test cases</a>
+<a href="https://github.com/htmw/HMS/blob/main/Application%20Testcases.xlsx">View application test cases</a>
 
 
 
