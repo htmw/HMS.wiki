@@ -298,7 +298,7 @@
   </tr>
   <tr>
     <td>Sprint 8</td>
-     <td><a href="https://youtu.be/rGTXOsCMSw4" rel="nofollow">Presentation Video</a></td>
+     <td><a href="https://www.youtube.com/watch?v=7crUMfZL86o" rel="nofollow">Presentation Video</a></td>
     <td> <a id="user-content-raw-url" href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%208_final.pptx">Deliverable PPT</a></td>
     <td> <a href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%208_final.pdf">PDF link</a></td>
     <td><a href="https://youtu.be/I_s-hU4gpXE">Demo Video</a></td>
