@@ -344,11 +344,11 @@
 <a href="https://github.com/htmw/HMS/blob/6cd743818e525fcd4584cbf158fcea29264bc170/Personas/Persona%202.png">Persona 2 </a><br>
 <a href="https://github.com/htmw/HMS/blob/6cd743818e525fcd4584cbf158fcea29264bc170/Personas/Persona%203.png">Persona 3 </a>
 
-<h3> Userstories </h3>
+<h3> UserStories </h3>
 <a href="https://github.com/htmw/HMS/blob/main/Application%20UserStories.xlsx">View Userstories</a>
 
-<h3> Acceptance criteria </h3>
-<a href="https://youtu.be/plVeG743P3s">View Acceptance Criteria </a>
+<h3> Acceptance Criteria </h3>
+<a href="https://github.com/htmw/HMS/blob/main/Acceptance%20Criteria.xlsx">View Acceptance Criteria </a>
 
 <h3> Application testcases </h3>
 <a href="https://github.com/htmw/HMS/blob/main/Application%20Testcases.xlsx">View Application Test Cases</a>
