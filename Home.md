@@ -179,7 +179,7 @@
     <td><a href="https://youtu.be/YrfUUPa4blA" rel="nofollow">Presentation Video</a></td>
     <td><a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%204.1.pptx">Presentation link</a></td>
     <td><a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%204.1.pdf">PDF link</a></td>
-    <td><a href="https://github.com/htmw/HMS/blob/408064a452b8ec140b97b92f6c8376cdd4f42018/Diagrams/Sprint4ademovideo_e%20-%20Made%20with%20Clipchamp.mp4">Demo Video1</a><br><a href="https://youtu.be/19jo5ZlJCMY">Demo Video2</a></td>
+    <td><a href="https://github.com/htmw/HMS/blob/408064a452b8ec140b97b92f6c8376cdd4f42018/Diagrams/Sprint4ademovideo_e%20-%20Made%20with%20Clipchamp.mp4">Demo Video</a></td>
     <td>12/21/22</td>
   </tr>
 </table>
