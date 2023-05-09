@@ -95,7 +95,7 @@
 
 
 <h3 align="left">Technical Paper:</h3>
-<a href="https://github.com/htmw/HMS/blob/408064a452b8ec140b97b92f6c8376cdd4f42018/CURA%20Tech%20Paper.docx">View Technical Paper</a>
+<a href="https://github.com/htmw/HMS/blob/main/TeamPictures/CURA%20Final%20Tech%20Paper.docx">View Technical Paper</a>
 
 
 
