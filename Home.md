@@ -83,14 +83,14 @@
 
 <h2>Cura Final Application Artifacts</h2>
 
-<h2>Cura demo</h2>
+<h2>Cura Demo</h2>
 <a href="https://www.youtube.com/watch?v=2T_TT5KMpSY">View Demo</a>
 
 
 
 
 
-<h3 align="left">Project Deployment manual:</h3>
+<h3 align="left">Project Deployment Manual:</h3>
 <a href="https://github.com/htmw/HMS/blob/2ed0d0dc4201acb4efeec030dbd52438563a1d46/DeployStepsCura.docx">Manual link</a>
 
 
