@@ -84,7 +84,7 @@
 <h2>Cura Final Application Artifacts</h2>
 
 <h2>Cura demo</h2>
-<a href="https://youtu.be/ZbYNZ-yiQbY">View Demo</a>
+<a href="https://www.youtube.com/watch?v=2T_TT5KMpSY">View Demo</a>
 
 
 
