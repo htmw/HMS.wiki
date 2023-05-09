@@ -305,14 +305,7 @@
     <td>05/09/23</td>
   </tr>
   
-<tr>
-    <td>Final Presentation</td>
-     <td><a href="https://youtu.be/2T_TT5KMpSY" rel="nofollow">Presentation Video</a></td>
-    <td> <a id="user-content-raw-url" href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%208_final.pptx">Deliverable PPT</a></td>
-    <td> <a href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%208_final.pdf">PDF link</a></td>
-    <td><a href="https://youtu.be/I_s-hU4gpXE">Demo Video</a></td>
-    <td>05/09/23</td>
-  </tr>
+
 
 
 </table>
