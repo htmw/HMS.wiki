@@ -314,7 +314,7 @@
 <a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/burndown%20chart%20sprint%205.png">Sprint 5 burndown charts and completed tasks</a><br>
 <a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/burndown%20chart%20sprint%206.png">Sprint 6 burndown charts and completed tasks</a><br>
 <a href="https://github.com/htmw/HMS/blob/64b5be7385f29df75112b757081c2169f0d6ae68/burndown%20chart%20retro%20-sprint/burndown%20chart%20sprint%207.png">Sprint 7 burndown charts and completed tasks</a><br>
-<a href="https://youtu.be/plVeG743P3s">Sprint 8 burndown charts and completed tasks</a><br>
+<a href="https://github.com/htmw/HMS/blob/main/burndown%20chart%20retro%20-sprint/Burndown%20chart%20Sprint%208.png">Sprint 8 burndown charts and completed tasks</a><br>
 
 
 <h2> Sprint retrospectives </h2>
